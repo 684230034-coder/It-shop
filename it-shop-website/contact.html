@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ติดต่อร้านไอทีเน็กซ์ สอบถามสินค้า ใบเสนอราคา และบริการซ่อม">
+  <title>ไอทีเน็กซ์ | ติดต่อ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">💻 ไอที<span>เน็กซ์</span></a>
+      <ul>
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="notebook.html">โน้ตบุ๊ก</a></li>
+        <li><a href="accessories.html">อุปกรณ์</a></li>
+        <li><a href="about.html">เกี่ยวกับเรา</a></li>
+        <li><a href="contact.html" class="active">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero page-hero">
+    <div>
+      <h1>ติดต่อเรา</h1>
+      <p>สอบถามสินค้า ขอใบเสนอราคา หรือแจ้งซ่อม</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="two-col" style="align-items:start">
+      <div>
+        <h2>ข้อมูลร้าน</h2>
+        <ul class="info-list">
+          <li>📍 123 ถนนตัวอย่าง ตำบลตัวอย่าง อำเภอเมือง</li>
+          <li>📞 <a href="tel:0800000000">080-000-0000</a></li>
+          <li>✉️ <a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li>🕙 เปิดทุกวัน 10:00 – 20:00 น.</li>
+        </ul>
+        <p class="note">* ข้อมูลติดต่อเป็นตัวอย่าง กรุณาแก้เป็นข้อมูลจริงของร้าน</p>
+      </div>
+
+      <form action="#" method="post">
+        <div>
+          <label for="name">ชื่อ</label>
+          <input type="text" id="name" name="name" placeholder="ชื่อของคุณ" required>
+        </div>
+        <div>
+          <label for="email">อีเมล</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="topic">หัวข้อ</label>
+          <select id="topic" name="topic">
+            <option>สอบถามสินค้า</option>
+            <option>ขอใบเสนอราคา</option>
+            <option>แจ้งซ่อม / อัปเกรด</option>
+            <option>ติชมบริการ</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">ข้อความ</label>
+          <textarea id="message" name="message" placeholder="พิมพ์ข้อความที่นี่" required></textarea>
+        </div>
+        <button type="submit" class="btn">ส่งข้อความ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ไอทีเน็กซ์ | เปิดทุกวัน 10:00 – 20:00 น.</p>
+  </footer>
+</body>
+</html>
